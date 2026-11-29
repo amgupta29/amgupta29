@@ -1,6 +1,6 @@
 ### Amrit Mohan
 
-Technical Product Owner in Sweden, working in applied AI. I build and run LLM systems hands-on, designed to be measured and safe to run: retrieval with evals, and multi-agent workflows with human approval gates.
+Applied AI, based in Sweden. I build and run LLM systems hands-on, designed to be measured and safe to run: retrieval with evals, and multi-agent workflows with human approval gates.
 
 **Public**
 
