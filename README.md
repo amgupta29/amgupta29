@@ -1,6 +1,6 @@
 ### Amrit Mohan
 
-AI engineer in Sweden. I build LLM systems that can be measured and are safe to run: retrieval with evals, and multi-agent workflows with human approval gates.
+Technical Product Owner in Gothenburg, working in applied AI. I build and run LLM systems hands-on, designed to be measured and safe to run: retrieval with evals, and multi-agent workflows with human approval gates.
 
 **Public**
 
