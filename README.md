@@ -1,6 +1,6 @@
 ### Amrit Mohan
 
-AI engineer in Stockholm. I build LLM systems that can be measured and are safe to run: retrieval with evals, and multi-agent workflows with human approval gates.
+AI engineer in Sweden. I build LLM systems that can be measured and are safe to run: retrieval with evals, and multi-agent workflows with human approval gates.
 
 **Public**
 
