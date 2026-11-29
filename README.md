@@ -1,6 +1,6 @@
 ### Amrit Mohan
 
-Applied AI, based in Sweden. I build and run LLM systems hands-on, designed to be measured and safe to run: retrieval with evals, and multi-agent workflows with human approval gates.
+I build and run LLM systems that you can measure and trust to act: retrieval scored by evals, and multi-agent workflows where a human approves every change that matters. Based in Sweden.
 
 **Public**
 
